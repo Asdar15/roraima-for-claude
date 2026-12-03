@@ -1,0 +1,27 @@
+{
+  "name": "roraima-hosts",
+  "displayName": "Roraima for hosts",
+  "version": "1.0.0",
+  "description": "Run your Roraima holiday rentals from Claude: bookings, listings, prices, devices and automations, with skills that explain how a Roraima owner account works, and your confirmation in the Roraima panel for anything that cannot be undone.",
+  "author": {
+    "name": "Roraima",
+    "email": "info@roraima.io",
+    "url": "https://roraima.io"
+  },
+  "homepage": "https://roraima.io",
+  "repository": "https://github.com/Asdar15/roraima-for-claude",
+  "license": "Apache-2.0",
+  "keywords": [
+    "holiday rentals",
+    "short-term rentals",
+    "bookings",
+    "smart locks",
+    "home automation",
+    "property management"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://roraima.io/roraima-in-your-ai/",
+  "supportUrl": "https://roraima.io/contacts/",
+  "privacyPolicyUrl": "https://roraima.io/privacy-policy/",
+  "termsOfServiceUrl": "https://roraima.io/roraima-general-terms-and-conditions/"
+}
