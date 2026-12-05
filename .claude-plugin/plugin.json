@@ -1,7 +1,7 @@
 {
   "name": "roraima-hosts",
   "displayName": "Roraima for hosts",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Run your Roraima holiday rentals from Claude: bookings, listings, prices, devices and automations, with skills that explain how a Roraima owner account works, and your confirmation in the Roraima panel for anything that cannot be undone.",
   "author": {
     "name": "Roraima",
