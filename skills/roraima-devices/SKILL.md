@@ -19,7 +19,7 @@ description: "Smart devices on Roraima: add locks and sensors from connected TTL
 
 ## Scenarios and automations
 
-A scenario is a saved sequence of steps: device actions and waits, up to 9. An automation is a scenario whose first step is a trigger, so it runs by itself: at set times (cron), when a reading crosses a value, when a state changes, when a condition lasts, or in a time window when a condition holds.
+A scenario is a saved sequence of steps: device actions and waits, up to 9. An automation is a scenario whose first step is a trigger, so it runs by itself: at set times (on a schedule), when a reading crosses a value, when a state changes, when a condition lasts, or in a time window when a condition holds.
 
 - Read list_scenarios first: it gives the steps, their devices and where each scenario is used. Codes and secrets inside the steps are hidden, so when changing a scenario keep every unchanged step with {"keep_step": n}; otherwise its hidden parameters are lost.
 - save_scenario creates, changes or copies a scenario, and steps replaces all the steps; the exact format of each step is in its description. The actions of each device come from list_devices. A new scenario is saved switched off.

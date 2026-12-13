@@ -1,6 +1,6 @@
 ---
 name: roraima-listings
-description: "Create, copy, price and publish Roraima listings: units, seasons and special dates, calendar and closures, external calendars from Airbnb, Booking.com or Vrbo, what guests are asked before arrival, door locks and scenarios of a listing, which unit a booking gets, and the spaces of a structure. Use it for any work on the owner's listings."
+description: "Create, copy, price and publish Roraima listings: units, seasons and special dates, calendar and closures, external calendars from Airbnb, Booking or Vrbo, what guests are asked before arrival, door locks and scenarios of a listing, which unit a booking gets, and the spaces of a structure. Use it for any work on the owner's listings."
 ---
 
 # Listings
